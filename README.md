@@ -40,8 +40,9 @@
    *CVPR 2026* (Published)<br>
    H. Park, **J. Seo**, J. Moon, H. Park, W. Byeon, S. Kim, H. Im, J. Lee, S. Kim — *2nd author*
 
-6. **Coming Soon !!**
-
+6. **InterPhysGS: Contact-Aware Differentiable MPM for Learning Multi-Material Interactions with 3D Gaussian Splatting**, 
+   **Submitted Nov 26** <br>
+   **J Seo**, J Lee, J Hwang, S Kim, G Lin, S Kim — *1st author*
 
 <br/>
 
